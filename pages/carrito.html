@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Carrito de compras de Deadlock Souls Shop. Administrá tus ítems y finalizá tu compra."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Carrito | Deadlock Souls Shop</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="../index.html">
+          <img src="../img/deadlock-logo.jpg" alt="logo deadlock" />
+          <span>Deadlock</span>
+        </a>
+      </div>
+
+      <nav class="header-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#productos">Productos</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono" aria-label="Carrito de compras">
+              🛒 <span id="contador-carrito"></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="text-secondary">Carrito de compras</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+      <section id="resumen-carrito" class="resumen-carrito"></section>
+      <div id="acciones-carrito" class="acciones-carrito"></div>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Nicolás Sgro para Talento Tech</p>
+      <nav aria-label="Navegación del pie de página">
+        <ul class="footer-list">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#productos">Productos</a></li>
+          <li><a href="./carrito.html">Carrito</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>

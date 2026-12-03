@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Deadlock Souls Shop - Tienda e-commerce con ítems de Deadlock conectados a la API oficial."
+    />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
       rel="stylesheet"
@@ -19,11 +23,16 @@
         </a>
       </div>
 
-      <nav class="header-nav">
+      <nav class="header-nav" aria-label="Navegación principal">
         <ul>
           <li><a href="./index.html">Inicio</a></li>
           <li><a href="#productos">Productos</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono" aria-label="Carrito de compras">
+              🛒 <span id="contador-carrito"></span>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -32,57 +41,13 @@
       <section class="inicio">
         <h1>Esta es nuestra selección de ítems de Deadlock</h1>
         <p class="parrafo">
-          Estos cuatro items fueron elegidos ya que considero que son los mejores objetos del juego o los que más me divierte usarlos.
+          Estos ítems fueron elegidos ya que considero que son los mejores objetos del juego o los que más me divierte usarlos.
         </p>
       </section>
 
       <section id="productos">
         <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
-        <div class="contenedor-tarjetas">
-          <article class="card">
-            <img src="./img/toxic-bullets.png" alt="toxic bullets" />
-            <h3>Toxic Bullets</h3>
-            <span class="categoria categoria-gun">Gun</span>
-            <p class="precio-almas">§ 3,200 Almas</p>
-            <p>
-              Tus balas acumulan sangrado en los enemigos, causándoles daño periódico según su salud máxima y reduciendo drásticamente su curación recibida.
-            </p>
-            <button class="btn bg-secondary text-dark">Comprar</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/slowing-bullets.png" alt="slowing bullets" />
-            <h3>Slowing Bullets</h3>
-            <span class="categoria categoria-gun">Gun</span>
-            <p class="precio-almas">§ 1,600 Almas</p>
-            <p>
-              Tus balas acumulan una ralentización sobre los enemigos impactados, reduciendo su velocidad de movimiento y distancia de desplazamiento.
-            </p>
-            <button class="btn bg-secondary text-dark">Comprar</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/unstoppable.png" alt="unstoppable" />
-            <h3>Unstoppable</h3>
-            <span class="categoria categoria-vitality">Vitality</span>
-            <p class="precio-almas">§ 6,400 Almas</p>
-            <p>
-              ACTIVA: Suprime temporalmente los efectos de estado negativos y otorga inmunidad total frente a aturdimientos, silencios, sueño e inmovilizaciones.
-            </p>
-            <button class="btn bg-secondary text-dark">Comprar</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/magic-carpet.png" alt="magic carpet" />
-            <h3>Magic Carpet</h3>
-            <span class="categoria categoria-spirit">Spirit</span>
-            <p class="precio-almas">§ 6,400 Almas</p>
-            <p>
-              ACTIVA: Invoca una alfombra mágica para desplazarte volando velozmente. Otorga inmunidad a ralentizaciones hasta ejecutar cualquier otra acción.
-            </p>
-            <button class="btn bg-secondary text-dark">Comprar</button>
-          </article>
-        </div>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
       </section>
 
       <section class="seccion-info">
@@ -95,13 +60,17 @@
 
     <footer>
       <p>Sitio realizado por Nicolás Sgro para Talento Tech</p>
-      <nav>
+      <nav aria-label="Navegación del pie de página">
         <ul class="footer-list">
           <li><a href="./index.html">Inicio</a></li>
           <li><a href="#productos">Productos</a></li>
+          <li><a href="./pages/carrito.html">Carrito</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/index.js" type="module"></script>
   </body>
 </html>
